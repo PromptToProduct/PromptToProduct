@@ -43,7 +43,7 @@ I focus on AI-assisted development, autonomous agents, intelligent automation, a
 
 | Project | Description | Status |
 |---|---|---|
-| AgentOS | Enterprise AI agent orchestration platform | Planned |
+| [AgentOS](https://github.com/PromptToProduct/AgentOS-Portfolio) | Local-first AI help-desk triage with Ollama, human review, and a Docker demo. | Demo available |
 | ModelRouter | Universal AI model gateway | Planned |
 | AgentGuard | AI evaluation and security platform | Planned |
 | QuantGuard | Financial risk intelligence platform | Planned |
